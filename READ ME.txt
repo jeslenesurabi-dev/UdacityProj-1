@@ -1,0 +1,4 @@
+WEBSITE URL : http://jess-s3-bucket1.s3-website-us-east-1.amazonaws.com/
+
+
+CLOUD FRONT DISTRIBUTION URL : d129bpq4y5m2vh.cloudfront.net
